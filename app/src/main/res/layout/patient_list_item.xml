@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="12dp"
+    android:background="#f5f5f5"
+    android:layout_margin="8dp">
+
+    <TextView
+        android:id="@+id/patientNameText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Patient Name"
+        android:textSize="16sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/patientIdText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Patient ID: "
+        android:textSize="14sp"
+        android:layout_marginTop="4dp" />
+
+    <TextView
+        android:id="@+id/checkInTimeText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Check-in: "
+        android:textSize="14sp"
+        android:layout_marginTop="4dp" />
+
+    <TextView
+        android:id="@+id/checkOutTimeText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Check-out: "
+        android:textSize="14sp"
+        android:layout_marginTop="4dp" />
+
+    <TextView
+        android:id="@+id/turnaroundTimeText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Turnaround Time: "
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:textColor="#ff6b6b"
+        android:layout_marginTop="8dp" />
+
+    <TextView
+        android:id="@+id/statusText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Status: Checked Out"
+        android:textSize="12sp"
+        android:layout_marginTop="4dp" />
+
+</LinearLayout>

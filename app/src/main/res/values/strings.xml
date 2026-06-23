@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Medicover Hospital</string>
+    <string name="patient_id">Patient ID</string>
+    <string name="patient_name">Patient Name</string>
+    <string name="check_in">Check In</string>
+    <string name="check_out">Check Out</string>
+    <string name="view_list">View Patient List</string>
+    <string name="turnaround_time">Turnaround Time</string>
+    <string name="status">Status</string>
+    <string name="checked_in">Checked In</string>
+    <string name="checked_out">Checked Out</string>
+</resources>
